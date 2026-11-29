@@ -8,11 +8,34 @@ const repoDir = path.resolve(__dirname, '..')
 const workspaceRoot = path.resolve(repoDir, '..')
 
 const FALLBACK_AUTH_SVG = [
-  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">',
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">',
   '<rect x="3" y="11" width="18" height="11" rx="2"/>',
   '<path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
   '</svg>',
 ].join('')
+
+/**
+ * 在生成市场索引图标时，为仅含 currentColor 线条的 24x24 SVG 自动包裹彩色圆角底框，
+ * 避免在 <img src="data:image/svg+xml;..."> 中失去主题继承而显示为暗色线条。
+ */
+function formatMarketSvg(svgRaw, gradient) {
+  if (!gradient || !svgRaw.includes('currentColor')) {
+    return svgRaw
+  }
+  const innerMatch = svgRaw.match(/<svg[^>]*>([\s\S]*?)<\/svg>/i)
+  if (!innerMatch) return svgRaw
+  const strokeWidthMatch = svgRaw.match(/stroke-width="([^"]+)"/i)
+  const strokeWidth = strokeWidthMatch?.[1] ?? '1.9'
+  const inner = innerMatch[1].replaceAll('currentColor', '#ffffff').trim()
+  const [fromColor, toColor] = gradient
+  return [
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">',
+    `<defs><linearGradient id="bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse"><stop stop-color="${fromColor}"/><stop offset="1" stop-color="${toColor}"/></linearGradient></defs>`,
+    '<rect x="4" y="4" width="56" height="56" rx="14" fill="url(#bg)"/>',
+    `<g transform="translate(14 14) scale(1.5)" fill="none" stroke="#ffffff" stroke-width="${strokeWidth}" stroke-linecap="round" stroke-linejoin="round">${inner}</g>`,
+    '</svg>',
+  ].join('')
+}
 
 function toSvgDataUri(svgRaw) {
   return `data:image/svg+xml;base64,${Buffer.from(svgRaw, 'utf8').toString('base64')}`
@@ -22,6 +45,7 @@ const CATALOG = [
   {
     dir: 'dsh-team-studio',
     repo: 'dsh-team-studio',
+    iconBg: ['#6366f1', '#4338ca'],
     title: { en: 'Team Studio', zh: 'Team 协作指挥台' },
     description: {
       en: 'Multi-Agent collaboration studio sidebar with role presets, read-only & write-scope guardrails, drill-down deliverables, task board, and Intent Guard integration.',
@@ -35,6 +59,7 @@ const CATALOG = [
   {
     dir: 'dsh-intent-guard',
     repo: 'dsh-intent-guard',
+    iconBg: ['#10b981', '#047857'],
     title: { en: 'Intent Guard', zh: '意图对齐守卫' },
     description: {
       en: 'Lightweight sidecar intent parser and turn-end alignment verifier using low-reasoning checks to prevent goal drift and trigger automatic steering.',
@@ -152,6 +177,7 @@ const CATALOG = [
   {
     dir: 'dsh-auth-login',
     repo: 'dsh-auth-login',
+    iconBg: ['#0ea5e9', '#1d4ed8'],
     title: { en: 'Password Auth & Remote Access', zh: '密码登录与免 Token 访问' },
     description: {
       en: 'Replaces URL launch tokens with a mobile-friendly password login page, HMAC-SHA256 session cookies, brute-force protection, and LAN/proxy host compatibility.',
@@ -216,12 +242,13 @@ const plugins = CATALOG.map((item) => {
 
   const iconFile = path.join(dirPath, 'icon.svg')
   const svgRaw = fs.existsSync(iconFile) ? fs.readFileSync(iconFile, 'utf8') : FALLBACK_AUTH_SVG
+  const marketSvg = formatMarketSvg(svgRaw, item.iconBg)
 
   return {
     name: pkg.name,
     title: item.title,
     description: item.description,
-    icon: toSvgDataUri(svgRaw),
+    icon: toSvgDataUri(marketSvg),
     author: typeof pkg.author === 'string' && pkg.author.trim() ? pkg.author : 'civilization-os',
     homepage: `${url}#readme`,
     repository: { url },
