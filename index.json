@@ -1,0 +1,629 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Civilization OS DSH Plugin Market",
+    "zh": "Civilization OS 插件市场索引"
+  },
+  "description": {
+    "en": "Curated DeepSeek Harness (DSH) ecosystem plugins by civilization-os: multi-agent collaboration, intent verification, Git DAG workbench, GenUI, Playwright, Skill/MCP, and Obsidian.",
+    "zh": "Civilization OS 维护的 DeepSeek Harness (DSH) 扩展生态索引：收录多 Agent 协作指挥台、意图一致性守卫、Git 工作台、GenUI、Obsidian、Playwright、Skill/MCP 等 11 款插件。"
+  },
+  "metadata": {
+    "categories": {
+      "agent-collaboration": {
+        "title": {
+          "en": "Agents & Guardrails",
+          "zh": "智能协作与守卫"
+        }
+      },
+      "workspace": {
+        "title": {
+          "en": "Workspace & DevTools",
+          "zh": "工作区与开发工具"
+        }
+      },
+      "automation": {
+        "title": {
+          "en": "Browser & Desktop",
+          "zh": "浏览器与桌面自动化"
+        }
+      },
+      "knowledge-ui": {
+        "title": {
+          "en": "UI & Knowledge",
+          "zh": "可视化与知识库"
+        }
+      },
+      "security": {
+        "title": {
+          "en": "Security & Remote Access",
+          "zh": "安全与远程访问"
+        }
+      }
+    },
+    "labels": {
+      "recommended": {
+        "title": {
+          "en": "Recommended",
+          "zh": "精选推荐"
+        }
+      },
+      "sidebar-right": {
+        "title": {
+          "en": "Right Sidebar",
+          "zh": "右侧栏"
+        }
+      },
+      "sidebar-left": {
+        "title": {
+          "en": "Left Sidebar",
+          "zh": "左侧栏"
+        }
+      },
+      "guardrails": {
+        "title": {
+          "en": "Guardrails",
+          "zh": "护栏增强"
+        }
+      },
+      "windows": {
+        "title": {
+          "en": "Windows",
+          "zh": "Windows"
+        }
+      }
+    },
+    "sortKeys": {
+      "featured": {
+        "title": {
+          "en": "Featured",
+          "zh": "综合推荐"
+        },
+        "order": "desc"
+      },
+      "updated": {
+        "title": {
+          "en": "Recently Updated",
+          "zh": "最近更新"
+        },
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@civilization/dsh-team-studio",
+      "title": {
+        "en": "Team Studio",
+        "zh": "Team 协作指挥台"
+      },
+      "description": {
+        "en": "Multi-Agent collaboration studio sidebar with role presets, read-only & write-scope guardrails, drill-down deliverables, task board, and Intent Guard integration.",
+        "zh": "Multi-Agent 协作指挥台：内置专家角色模板、只读与 write_scopes 写范围守卫、二级汇报钻取、任务与产物看板，并联动 Intent Guard 实现总意图对齐。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogIDxwYXRoIGQ9Ik0xNiAyMXYtMmE0IDQgMCAwIDAtNC00SDZhNCA0IDAgMCAwLTQgNHYyIi8+CiAgPGNpcmNsZSBjeD0iOSIgY3k9IjciIHI9IjQiLz4KICA8cGF0aCBkPSJNMjIgMjF2LTJhNCA0IDAgMCAwLTMtMy44NyIvPgogIDxwYXRoIGQ9Ik0xNiAzLjEzYTQgNCAwIDAgMSAwIDcuNzUiLz4KPC9zdmc+Cg==",
+      "author": "civilization-os",
+      "homepage": "https://github.com/civilization-os/dsh-team-studio#readme",
+      "repository": {
+        "url": "https://github.com/civilization-os/dsh-team-studio"
+      },
+      "metadata": {
+        "category": "agent-collaboration",
+        "keywords": [
+          "multi-agent",
+          "team",
+          "orchestration",
+          "subagent",
+          "write-guard",
+          "sidebar"
+        ],
+        "labels": [
+          "recommended",
+          "sidebar-right",
+          "guardrails"
+        ],
+        "sortKeys": {
+          "featured": 100,
+          "updated": 1795941525
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795941525,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/civilization-os/dsh-team-studio",
+            "commit": "cedbcafa4cf687bcb188e56cf084824d464b243b"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@civilization/dsh-intent-guard",
+      "title": {
+        "en": "Intent Guard",
+        "zh": "意图对齐守卫"
+      },
+      "description": {
+        "en": "Lightweight sidecar intent parser and turn-end alignment verifier using low-reasoning checks to prevent goal drift and trigger automatic steering.",
+        "zh": "轻量旁路意图解析与目标一致性校验守卫：低推理旁路提炼目标清单，结束前核验执行结果并自动触发偏差纠偏。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogIDxwYXRoIGQ9Ik0xMiAyMnM4LTQgOC0xMFY1bC04LTMtOCAzdjdjMCA2IDggMTAgOCAxMHoiLz4KICA8cGF0aCBkPSJtOSAxMiAyIDIgNC00Ii8+Cjwvc3ZnPgo=",
+      "author": "civilization-os",
+      "homepage": "https://github.com/civilization-os/dsh-intent-guard#readme",
+      "repository": {
+        "url": "https://github.com/civilization-os/dsh-intent-guard"
+      },
+      "metadata": {
+        "category": "agent-collaboration",
+        "keywords": [
+          "intent",
+          "guardrails",
+          "verification",
+          "alignment",
+          "steering"
+        ],
+        "labels": [
+          "recommended",
+          "guardrails"
+        ],
+        "sortKeys": {
+          "featured": 95,
+          "updated": 1795941525
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1795941525,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/civilization-os/dsh-intent-guard",
+            "commit": "f9facec66dcbb817216c1869ed59de1e845c5005"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@civilization/deepseek-genui",
+      "title": {
+        "en": "GenUI Interactive Studio",
+        "zh": "GenUI 交互组件工坊"
+      },
+      "description": {
+        "en": "7-dimensional rich generative UI workbench for DSH featuring offline Mermaid diagrams, ReactFlow graphs, interactive charts, and host-isolated rendering.",
+        "zh": "DSH 富媒体交互组件工作台：支持离线 Mermaid、ReactFlow 拓扑图、交互式数据可视化图表及宿主隔离渲染。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjMkY2RkVEIi8+CiAgPHBhdGggZD0iTTkgMTFoMTRNOSAxNmg5TTkgMjFoNSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTIyLjQgMTYuOGwxLjMgMy4zIDMuMyAxLjMtMy4zIDEuMy0xLjMgMy4zLTEuMy0zLjMtMy4zLTEuMyAzLjMtMS4zeiIgZmlsbD0iI0ZGRkZGRiIvPgo8L3N2Zz4K",
+      "author": "civilization-os",
+      "homepage": "https://github.com/civilization-os/deepseek-harness-genui#readme",
+      "repository": {
+        "url": "https://github.com/civilization-os/deepseek-harness-genui"
+      },
+      "metadata": {
+        "category": "knowledge-ui",
+        "keywords": [
+          "genui",
+          "generative-ui",
+          "mermaid",
+          "reactflow",
+          "visualization"
+        ],
+        "labels": [
+          "recommended",
+          "sidebar-left"
+        ],
+        "sortKeys": {
+          "featured": 90,
+          "updated": 1795874553
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.5",
+          "publishTimestamp": 1795874553,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/civilization-os/deepseek-harness-genui",
+            "commit": "ad70c92f49ab48427a5450c190c9df1e370f8809"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@civilization/dsh-git-workbench",
+      "title": {
+        "en": "Git Workbench",
+        "zh": "Git 版本控制工作台"
+      },
+      "description": {
+        "en": "IDEA-grade Git workbench sidebar featuring a multi-lane DAG commit graph, diff inspector, tag management, branch pill switcher, and AI Git tools.",
+        "zh": "IDEA 级 Git 版本控制工作台：多泳道 DAG 提交图谱、工作区 Diff 比对、标签管理、底部分支切换胶囊及模型 Git 工具集。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjRjA1MTMzIi8+CiAgPGxpbmUgeDE9IjExIiB5MT0iOSIgeDI9IjExIiB5Mj0iMjMiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0xMSAxOGMwLTMgMy01IDYtNWgzYzEuNSAwIDItMSAyLTJ2LTEiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSIvPgogIDxjaXJjbGUgY3g9IjExIiBjeT0iMjIiIHI9IjIuOCIgZmlsbD0iI0YwNTEzMyIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogIDxjaXJjbGUgY3g9IjExIiBjeT0iOSIgcj0iMi44IiBmaWxsPSIjRjA1MTMzIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPGNpcmNsZSBjeD0iMjIiIGN5PSIxMCIgcj0iMi44IiBmaWxsPSIjRjA1MTMzIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMi4yIi8+Cjwvc3ZnPgo=",
+      "author": "civilization-os",
+      "homepage": "https://github.com/civilization-os/dsh-git-workbench#readme",
+      "repository": {
+        "url": "https://github.com/civilization-os/dsh-git-workbench"
+      },
+      "metadata": {
+        "category": "workspace",
+        "keywords": [
+          "git",
+          "dag",
+          "diff",
+          "version-control",
+          "branch",
+          "sidebar"
+        ],
+        "labels": [
+          "recommended",
+          "sidebar-right"
+        ],
+        "sortKeys": {
+          "featured": 88,
+          "updated": 1794846639
+        }
+      },
+      "versions": [
+        {
+          "version": "0.4.9",
+          "publishTimestamp": 1794846639,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/civilization-os/dsh-git-workbench",
+            "commit": "9a2f735596f8bfab0e4d9ea979f406e346d33f49"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@civilization/dsh-workspace-files",
+      "title": {
+        "en": "Workspace Files+",
+        "zh": "工作区文件增强"
+      },
+      "description": {
+        "en": "Enhanced right-sidebar workspace file explorer with instant fuzzy search, dual-view navigation, and one-click @-mention rich tag insertion.",
+        "zh": "增强型右侧栏工作区文件浏览器：支持即时模糊检索、目录树双视图跳转与一键向输入框插入官方 @-mention 引用标签。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjMDI4NEM3Ii8+CiAgPHBhdGggZD0iTTYgOC41QzYgNy40IDYuOSA2LjUgOCA2LjVIMTJDMTIuNiA2LjUgMTMuMSA2LjggMTMuNSA3LjJMMTUuMyA5SDI0QzI1LjEgOSAyNiA5LjkgMjYgMTFWMjJDMjYgMjMuMSAyNS4xIDI0IDI0IDI0SDhDNi45IDI0IDYgMjMuMSA2IDIyVjguNVoiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=",
+      "author": "civilization-os",
+      "homepage": "https://github.com/civilization-os/dsh-workspace-files#readme",
+      "repository": {
+        "url": "https://github.com/civilization-os/dsh-workspace-files"
+      },
+      "metadata": {
+        "category": "workspace",
+        "keywords": [
+          "files",
+          "explorer",
+          "search",
+          "mention",
+          "workspace"
+        ],
+        "labels": [
+          "sidebar-right"
+        ],
+        "sortKeys": {
+          "featured": 82,
+          "updated": 1794158563
+        }
+      },
+      "versions": [
+        {
+          "version": "0.3.8",
+          "publishTimestamp": 1794158563,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/civilization-os/dsh-workspace-files",
+            "commit": "6e178471e11c78ac402f0f9a6ea4a407c92bdd37"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@civilization/deepseek-harness-skill-mcp",
+      "title": {
+        "en": "Skill & MCP Hub",
+        "zh": "技能与 MCP 中心"
+      },
+      "description": {
+        "en": "Unified left-sidebar hub for scanning custom external Skills, hot-plugging Stdio/HTTP/SSE MCP servers, and managing global tool allowlists.",
+        "zh": "左侧栏一级技能与 MCP 服务中枢：支持扫描自定义 Skill 目录、热插拔 Stdio/HTTP/SSE MCP 服务以及工具权限白名单管理。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjN0MzQUVEIi8+CiAgPHBhdGggZD0iTTExIDZ2NU0yMSA2djVNOCAxMWgxNnY2YTggOCAwIDAgMS04IDhoMGE4IDggMCAwIDEtOC04di02eiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTE2IDI1djMiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K",
+      "author": "civilization-os",
+      "homepage": "https://github.com/civilization-os/dsh-skill-mcp#readme",
+      "repository": {
+        "url": "https://github.com/civilization-os/dsh-skill-mcp"
+      },
+      "metadata": {
+        "category": "workspace",
+        "keywords": [
+          "skill",
+          "mcp",
+          "tools",
+          "stdio",
+          "sse"
+        ],
+        "labels": [
+          "sidebar-left"
+        ],
+        "sortKeys": {
+          "featured": 80,
+          "updated": 1795874541
+        }
+      },
+      "versions": [
+        {
+          "version": "0.3.6",
+          "publishTimestamp": 1795874541,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/civilization-os/dsh-skill-mcp",
+            "commit": "89deca6b28772fcbadd88c84781b315b532a7df6"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@civilization/deepseek-harness-playwright",
+      "title": {
+        "en": "Playwright Browser Driver",
+        "zh": "Playwright 浏览器驱动"
+      },
+      "description": {
+        "en": "Native Chrome/Edge browser automation driver with DOM extraction, trusted origin policies, sensitive header control, and reusable Runbook debugging.",
+        "zh": "本机 Chrome/Edge 浏览器自动化驱动：支持网页交互、DOM 树提取、安全信任域管控与 Runbook 录制回放调试工作台。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjMkVBRDMzIi8+CiAgPHJlY3QgeD0iNiIgeT0iNyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE3IiByeD0iMy41IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwYXRoIGQ9Ik02IDEyaDIwIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxjaXJjbGUgY3g9IjEwIiBjeT0iOS41IiByPSIxLjIiIGZpbGw9IiNGRkZGRkYiLz4KICA8Y2lyY2xlIGN4PSIxMy41IiBjeT0iOS41IiByPSIxLjIiIGZpbGw9IiNGRkZGRkYiLz4KICA8cGF0aCBkPSJNMTIgMTcuNWwyLjUgMi41IDUtNSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K",
+      "author": "civilization-os",
+      "homepage": "https://github.com/civilization-os/dsh-playwright#readme",
+      "repository": {
+        "url": "https://github.com/civilization-os/dsh-playwright"
+      },
+      "metadata": {
+        "category": "automation",
+        "keywords": [
+          "playwright",
+          "browser",
+          "automation",
+          "runbook",
+          "e2e"
+        ],
+        "labels": [
+          "sidebar-left"
+        ],
+        "sortKeys": {
+          "featured": 78,
+          "updated": 1794928819
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9.4",
+          "publishTimestamp": 1794928819,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/civilization-os/dsh-playwright",
+            "commit": "198268a8c1e372fe8a2322c4a8fd989e5aa78cad"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@civilization/dsh-computer-operator",
+      "title": {
+        "en": "Windows Computer Operator",
+        "zh": "桌面操作助手"
+      },
+      "description": {
+        "en": "Windows native desktop automation plugin with multimodal visual grounding, mouse/keyboard control, window actions, and safety safeguards.",
+        "zh": "基于 Windows 原生接口与多模态视觉定位的桌面自动化插件，支持鼠标键盘操作、窗口交互与安全护栏。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjMjU2M0VCIi8+CiAgPCEtLSBNb25pdG9yIHNjcmVlbiAtLT4KICA8cmVjdCB4PSI1IiB5PSI2IiB3aWR0aD0iMjIiIGhlaWdodD0iMTUiIHJ4PSIyIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPCEtLSBTdGFuZCAtLT4KICA8cGF0aCBkPSJNMTMgMjF2M2g2di0zIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTAgMjRoMTIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwhLS0gTW91c2UgcG9pbnRlciBpbnNpZGUgc2NyZWVuIC0tPgogIDxwYXRoIGQ9Ik0xMSAxMGw1LjUgNS41LTIuMi40IDEuOCAzLjYtMS40LjctMS44LTMuNi0xLjkgMS40VjEweiIgZmlsbD0iIzM4QkRGOCIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjAuOCIvPgo8L3N2Zz4K",
+      "author": "civilization-os",
+      "homepage": "https://github.com/civilization-os/dsh-computer-operator#readme",
+      "repository": {
+        "url": "https://github.com/civilization-os/dsh-computer-operator"
+      },
+      "metadata": {
+        "category": "automation",
+        "keywords": [
+          "computer-use",
+          "desktop",
+          "windows",
+          "gui",
+          "automation"
+        ],
+        "labels": [
+          "windows"
+        ],
+        "sortKeys": {
+          "featured": 75,
+          "updated": 1795022832
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795022832,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/civilization-os/dsh-computer-operator",
+            "commit": "dbc4a7de815fa465c507c3270b88b730f5163617"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@civilization/dsh-drawio",
+      "title": {
+        "en": "Draw.io Whiteboard",
+        "zh": "Draw.io 架构白板"
+      },
+      "description": {
+        "en": "Offline local Draw.io diagram editor inside DSH for previewing/editing .drawio files and generating architecture diagrams via AI tools.",
+        "zh": "本地离线 Draw.io 流程图与架构图编辑器：工作台直接预览编辑 .drawio 文件，并内置 AI 自动绘图与改图工具。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjRjA4QzAwIi8+CiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjgiIGhlaWdodD0iOCIgcng9IjIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMTgiIHk9IjE4IiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiByeD0iMiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cGF0aCBkPSJNMTAgMTR2OGg4IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=",
+      "author": "civilization-os",
+      "homepage": "https://github.com/civilization-os/dsh-drawio#readme",
+      "repository": {
+        "url": "https://github.com/civilization-os/dsh-drawio"
+      },
+      "metadata": {
+        "category": "knowledge-ui",
+        "keywords": [
+          "drawio",
+          "diagram",
+          "architecture",
+          "flowchart",
+          "whiteboard"
+        ],
+        "labels": [],
+        "sortKeys": {
+          "featured": 72,
+          "updated": 1794846607
+        }
+      },
+      "versions": [
+        {
+          "version": "0.4.6",
+          "publishTimestamp": 1794846607,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/civilization-os/dsh-drawio",
+            "commit": "9d878d05719bc9d29287821d2fc35f49242c970d"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@civilization/dsh-obsidian",
+      "title": {
+        "en": "Obsidian Knowledge Bridge",
+        "zh": "Obsidian 知识库联动"
+      },
+      "description": {
+        "en": "Right-sidebar integration for local Obsidian vaults featuring active note awareness, backlink graph navigation, and agent note tools.",
+        "zh": "原生联动本地 Obsidian 知识库：自动嗅探活动 Vault、活跃笔记感知、双链拓扑图谱及一键唤起客户端。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjNkI0NkMxIi8+CiAgPHBhdGggZD0iTTEyIDdsLTQgOCA4IDEwIDgtMTAtNC04aC04eiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik04IDE1aDE2TTE2IDd2MTgiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo=",
+      "author": "civilization-os",
+      "homepage": "https://github.com/civilization-os/dsh-obsidian#readme",
+      "repository": {
+        "url": "https://github.com/civilization-os/dsh-obsidian"
+      },
+      "metadata": {
+        "category": "knowledge-ui",
+        "keywords": [
+          "obsidian",
+          "notes",
+          "vault",
+          "knowledge-graph",
+          "markdown"
+        ],
+        "labels": [
+          "sidebar-right"
+        ],
+        "sortKeys": {
+          "featured": 70,
+          "updated": 1794846645
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.6",
+          "publishTimestamp": 1794846645,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/civilization-os/dsh-obsidian",
+            "commit": "b48959e83b9f1179f19c52053cf08d0d2942f566"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@civilization/dsh-auth-login",
+      "title": {
+        "en": "Password Auth & Remote Access",
+        "zh": "密码登录与免 Token 访问"
+      },
+      "description": {
+        "en": "Replaces URL launch tokens with a mobile-friendly password login page, HMAC-SHA256 session cookies, brute-force protection, and LAN/proxy host compatibility.",
+        "zh": "以响应式密码登录页与 HMAC-SHA256 签名 Cookie 替代 URL 启动 Token，支持局域网/反代/移动端直接安全访问。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjBhNWZhIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMyIgeT0iMTEiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxMSIgcng9IjIiLz48cGF0aCBkPSJNNyAxMVY3YTUgNSAwIDAgMSAxMCAwdjQiLz48L3N2Zz4=",
+      "author": "civilization-os",
+      "homepage": "https://github.com/civilization-os/dsh-auth-login#readme",
+      "repository": {
+        "url": "https://github.com/civilization-os/dsh-auth-login"
+      },
+      "metadata": {
+        "category": "security",
+        "keywords": [
+          "auth",
+          "login",
+          "password",
+          "remote-access",
+          "security",
+          "cookie"
+        ],
+        "labels": [
+          "guardrails"
+        ],
+        "sortKeys": {
+          "featured": 68,
+          "updated": 1794160351
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1794160351,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/civilization-os/dsh-auth-login",
+            "commit": "0ea903570f6e0ea59f553218dca648f302cce83f"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
