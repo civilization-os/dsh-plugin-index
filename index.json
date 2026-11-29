@@ -124,17 +124,17 @@
         ],
         "sortKeys": {
           "featured": 100,
-          "updated": 1795941525
+          "updated": 1795944628
         }
       },
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1795941525,
+          "publishTimestamp": 1795944628,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-team-studio",
-            "commit": "cedbcafa4cf687bcb188e56cf084824d464b243b"
+            "commit": "2dbf3475861a514b27ccbf9658054a97dcab7dc2"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
@@ -173,17 +173,17 @@
         ],
         "sortKeys": {
           "featured": 95,
-          "updated": 1795941525
+          "updated": 1795944625
         }
       },
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1795941525,
+          "publishTimestamp": 1795944625,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-intent-guard",
-            "commit": "f9facec66dcbb817216c1869ed59de1e845c5005"
+            "commit": "87bd0481fc0f363be6988b38f2ec030d5b76d049"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
