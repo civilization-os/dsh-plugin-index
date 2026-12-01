@@ -173,17 +173,17 @@
         ],
         "sortKeys": {
           "featured": 95,
-          "updated": 1795944625
+          "updated": 1796133560
         }
       },
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1795944625,
+          "publishTimestamp": 1796133560,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-intent-guard",
-            "commit": "87bd0481fc0f363be6988b38f2ec030d5b76d049"
+            "commit": "504409536e24c8b3e43dce96b92d9aa783ade8b7"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
@@ -272,17 +272,17 @@
         ],
         "sortKeys": {
           "featured": 88,
-          "updated": 1794846639
+          "updated": 1796133625
         }
       },
       "versions": [
         {
           "version": "0.4.9",
-          "publishTimestamp": 1794846639,
+          "publishTimestamp": 1796133625,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-git-workbench",
-            "commit": "9a2f735596f8bfab0e4d9ea979f406e346d33f49"
+            "commit": "ece3df2ca7169cc0d9bdc179c6b42aa16f0eb5d0"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
@@ -320,17 +320,17 @@
         ],
         "sortKeys": {
           "featured": 82,
-          "updated": 1794158563
+          "updated": 1796134151
         }
       },
       "versions": [
         {
           "version": "0.3.8",
-          "publishTimestamp": 1794158563,
+          "publishTimestamp": 1796134151,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-workspace-files",
-            "commit": "6e178471e11c78ac402f0f9a6ea4a407c92bdd37"
+            "commit": "0a9998f1bad2d2e1b0f7452d9c675039f8c44218"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
@@ -416,17 +416,17 @@
         ],
         "sortKeys": {
           "featured": 78,
-          "updated": 1794928819
+          "updated": 1796134136
         }
       },
       "versions": [
         {
           "version": "0.9.4",
-          "publishTimestamp": 1794928819,
+          "publishTimestamp": 1796134136,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-playwright",
-            "commit": "198268a8c1e372fe8a2322c4a8fd989e5aa78cad"
+            "commit": "1e006af22924086141f68d59678aba5e0c6f682b"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
@@ -464,17 +464,17 @@
         ],
         "sortKeys": {
           "featured": 75,
-          "updated": 1795022832
+          "updated": 1796133587
         }
       },
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1795022832,
+          "publishTimestamp": 1796133587,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-computer-operator",
-            "commit": "dbc4a7de815fa465c507c3270b88b730f5163617"
+            "commit": "1899427ba60e5d961ad74f5ca9c191669791a51d"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
@@ -510,17 +510,17 @@
         "labels": [],
         "sortKeys": {
           "featured": 72,
-          "updated": 1794846607
+          "updated": 1796133594
         }
       },
       "versions": [
         {
           "version": "0.4.6",
-          "publishTimestamp": 1794846607,
+          "publishTimestamp": 1796133594,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-drawio",
-            "commit": "9d878d05719bc9d29287821d2fc35f49242c970d"
+            "commit": "2fc6ed37a74ee9970e1c5f1d9e3ecfebc287796b"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
@@ -558,17 +558,17 @@
         ],
         "sortKeys": {
           "featured": 70,
-          "updated": 1794846645
+          "updated": 1796134106
         }
       },
       "versions": [
         {
           "version": "0.1.6",
-          "publishTimestamp": 1794846645,
+          "publishTimestamp": 1796134106,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-obsidian",
-            "commit": "b48959e83b9f1179f19c52053cf08d0d2942f566"
+            "commit": "d2e2f150153548757ea649c39ad394c7025bf287"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
@@ -607,17 +607,17 @@
         ],
         "sortKeys": {
           "featured": 68,
-          "updated": 1794160351
+          "updated": 1796133578
         }
       },
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1794160351,
+          "publishTimestamp": 1796133578,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-auth-login",
-            "commit": "0ea903570f6e0ea59f553218dca648f302cce83f"
+            "commit": "6e98f8a540f85a03c52c3d129462d5d7cff847de"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
