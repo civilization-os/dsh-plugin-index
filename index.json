@@ -124,17 +124,17 @@
         ],
         "sortKeys": {
           "featured": 100,
-          "updated": 1795944628
+          "updated": 1796661332
         }
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1795944628,
+          "version": "0.1.1",
+          "publishTimestamp": 1796661332,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-team-studio",
-            "commit": "2dbf3475861a514b27ccbf9658054a97dcab7dc2"
+            "commit": "47e7d567b6c0efba95ada5831c446c63cd1b923c"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
@@ -173,17 +173,17 @@
         ],
         "sortKeys": {
           "featured": 95,
-          "updated": 1796133560
+          "updated": 1796661329
         }
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1796133560,
+          "version": "0.2.1",
+          "publishTimestamp": 1796661329,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-intent-guard",
-            "commit": "504409536e24c8b3e43dce96b92d9aa783ade8b7"
+            "commit": "7264768f88276de320de5cb5edc160191c83bf82"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
@@ -272,17 +272,17 @@
         ],
         "sortKeys": {
           "featured": 88,
-          "updated": 1796133625
+          "updated": 1796662130
         }
       },
       "versions": [
         {
-          "version": "0.4.9",
-          "publishTimestamp": 1796133625,
+          "version": "0.4.10",
+          "publishTimestamp": 1796662130,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-git-workbench",
-            "commit": "ece3df2ca7169cc0d9bdc179c6b42aa16f0eb5d0"
+            "commit": "85633af10bb3acf31bc4cce899a4f8861babefc8"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
@@ -320,17 +320,17 @@
         ],
         "sortKeys": {
           "featured": 82,
-          "updated": 1796134151
+          "updated": 1796660944
         }
       },
       "versions": [
         {
-          "version": "0.3.8",
-          "publishTimestamp": 1796134151,
+          "version": "0.4.0",
+          "publishTimestamp": 1796660944,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-workspace-files",
-            "commit": "0a9998f1bad2d2e1b0f7452d9c675039f8c44218"
+            "commit": "1c1a4ad7e68d2367f436f0004000a677ce3e545a"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
