@@ -6,7 +6,7 @@
   },
   "description": {
     "en": "Curated DeepSeek Harness (DSH) ecosystem plugins by civilization-os: multi-agent collaboration, intent verification, Git DAG workbench, GenUI, Playwright, Skill/MCP, and Obsidian.",
-    "zh": "Civilization OS 维护的 DeepSeek Harness (DSH) 扩展生态索引：收录多 Agent 协作指挥台、意图一致性守卫、Git 工作台、GenUI、Obsidian、Playwright、Skill/MCP 等 11 款插件。"
+    "zh": "Civilization OS 维护的 DeepSeek Harness (DSH) 扩展生态索引：收录多 Agent 协作指挥台、意图一致性守卫、Git 工作台、GenUI、Obsidian、Playwright、Skill/MCP 等 9 款插件。"
   },
   "metadata": {
     "categories": {
@@ -124,20 +124,20 @@
         ],
         "sortKeys": {
           "featured": 100,
-          "updated": 1796661332
+          "updated": 1797780781
         }
       },
       "versions": [
         {
-          "version": "0.1.1",
-          "publishTimestamp": 1796661332,
+          "version": "0.1.2",
+          "publishTimestamp": 1797780781,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-team-studio",
-            "commit": "47e7d567b6c0efba95ada5831c446c63cd1b923c"
+            "commit": "0c912d3edc01f223174aa16c99ebfd5019b322ea"
           },
           "engines": {
-            "dsh": ">=0.2.0 <0.3.0"
+            "dsh": ">=0.3.0-0 <0.4.0"
           }
         }
       ]
@@ -173,20 +173,20 @@
         ],
         "sortKeys": {
           "featured": 95,
-          "updated": 1796661329
+          "updated": 1797780758
         }
       },
       "versions": [
         {
-          "version": "0.2.1",
-          "publishTimestamp": 1796661329,
+          "version": "0.2.2",
+          "publishTimestamp": 1797780758,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-intent-guard",
-            "commit": "7264768f88276de320de5cb5edc160191c83bf82"
+            "commit": "f4c86faabda00e97f6ba3fb3c538e5b32043de0b"
           },
           "engines": {
-            "dsh": ">=0.2.0 <0.3.0"
+            "dsh": ">=0.3.0-0 <0.4.0"
           }
         }
       ]
@@ -222,20 +222,20 @@
         ],
         "sortKeys": {
           "featured": 90,
-          "updated": 1795874553
+          "updated": 1797780744
         }
       },
       "versions": [
         {
-          "version": "1.0.5",
-          "publishTimestamp": 1795874553,
+          "version": "1.0.6",
+          "publishTimestamp": 1797780744,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/deepseek-harness-genui",
-            "commit": "ad70c92f49ab48427a5450c190c9df1e370f8809"
+            "commit": "4f77d4977650d3a4b6ab0ca5583345a767d74998"
           },
           "engines": {
-            "dsh": ">=0.2.0 <0.3.0"
+            "dsh": ">=0.3.0-0 <0.4.0"
           }
         }
       ]
@@ -272,20 +272,20 @@
         ],
         "sortKeys": {
           "featured": 88,
-          "updated": 1796662130
+          "updated": 1797780754
         }
       },
       "versions": [
         {
-          "version": "0.4.10",
-          "publishTimestamp": 1796662130,
+          "version": "0.4.11",
+          "publishTimestamp": 1797780754,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-git-workbench",
-            "commit": "85633af10bb3acf31bc4cce899a4f8861babefc8"
+            "commit": "121630035d9b14f8e814416db30ec062ef2e2019"
           },
           "engines": {
-            "dsh": ">=0.2.0 <0.3.0"
+            "dsh": ">=0.3.0-0 <0.4.0"
           }
         }
       ]
@@ -320,20 +320,20 @@
         ],
         "sortKeys": {
           "featured": 82,
-          "updated": 1796660944
+          "updated": 1797780785
         }
       },
       "versions": [
         {
-          "version": "0.4.0",
-          "publishTimestamp": 1796660944,
+          "version": "0.4.1",
+          "publishTimestamp": 1797780785,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-workspace-files",
-            "commit": "1c1a4ad7e68d2367f436f0004000a677ce3e545a"
+            "commit": "7ad402331da3680eb57b1ac1656d69b31d033a8e"
           },
           "engines": {
-            "dsh": ">=0.2.0 <0.3.0"
+            "dsh": ">=0.3.0-0 <0.4.0"
           }
         }
       ]
@@ -368,20 +368,20 @@
         ],
         "sortKeys": {
           "featured": 80,
-          "updated": 1795874541
+          "updated": 1797780776
         }
       },
       "versions": [
         {
-          "version": "0.3.6",
-          "publishTimestamp": 1795874541,
+          "version": "0.3.7",
+          "publishTimestamp": 1797780776,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-skill-mcp",
-            "commit": "89deca6b28772fcbadd88c84781b315b532a7df6"
+            "commit": "76c753029824b52afe08ebe6fdeaa059b69880c4"
           },
           "engines": {
-            "dsh": ">=0.2.0 <0.3.0"
+            "dsh": ">=0.3.0-0 <0.4.0"
           }
         }
       ]
@@ -416,68 +416,20 @@
         ],
         "sortKeys": {
           "featured": 78,
-          "updated": 1796134136
+          "updated": 1797780772
         }
       },
       "versions": [
         {
-          "version": "0.9.4",
-          "publishTimestamp": 1796134136,
+          "version": "0.9.6",
+          "publishTimestamp": 1797780772,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-playwright",
-            "commit": "1e006af22924086141f68d59678aba5e0c6f682b"
+            "commit": "7a629f9bd30d1c278638d9a4c935512ef74f6f5f"
           },
           "engines": {
-            "dsh": ">=0.2.0 <0.3.0"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@civilization/dsh-computer-operator",
-      "title": {
-        "en": "Windows Computer Operator",
-        "zh": "桌面操作助手"
-      },
-      "description": {
-        "en": "Windows native desktop automation plugin with multimodal visual grounding, mouse/keyboard control, window actions, and safety safeguards.",
-        "zh": "基于 Windows 原生接口与多模态视觉定位的桌面自动化插件，支持鼠标键盘操作、窗口交互与安全护栏。"
-      },
-      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjMjU2M0VCIi8+CiAgPCEtLSBNb25pdG9yIHNjcmVlbiAtLT4KICA8cmVjdCB4PSI1IiB5PSI2IiB3aWR0aD0iMjIiIGhlaWdodD0iMTUiIHJ4PSIyIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPCEtLSBTdGFuZCAtLT4KICA8cGF0aCBkPSJNMTMgMjF2M2g2di0zIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTAgMjRoMTIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwhLS0gTW91c2UgcG9pbnRlciBpbnNpZGUgc2NyZWVuIC0tPgogIDxwYXRoIGQ9Ik0xMSAxMGw1LjUgNS41LTIuMi40IDEuOCAzLjYtMS40LjctMS44LTMuNi0xLjkgMS40VjEweiIgZmlsbD0iIzM4QkRGOCIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjAuOCIvPgo8L3N2Zz4K",
-      "author": "civilization-os",
-      "homepage": "https://github.com/civilization-os/dsh-computer-operator#readme",
-      "repository": {
-        "url": "https://github.com/civilization-os/dsh-computer-operator"
-      },
-      "metadata": {
-        "category": "automation",
-        "keywords": [
-          "computer-use",
-          "desktop",
-          "windows",
-          "gui",
-          "automation"
-        ],
-        "labels": [
-          "windows"
-        ],
-        "sortKeys": {
-          "featured": 75,
-          "updated": 1796133587
-        }
-      },
-      "versions": [
-        {
-          "version": "0.1.0",
-          "publishTimestamp": 1796133587,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/civilization-os/dsh-computer-operator",
-            "commit": "1899427ba60e5d961ad74f5ca9c191669791a51d"
-          },
-          "engines": {
-            "dsh": ">=0.2.0 <0.3.0"
+            "dsh": ">=0.3.0-0 <0.4.0"
           }
         }
       ]
@@ -510,20 +462,20 @@
         "labels": [],
         "sortKeys": {
           "featured": 72,
-          "updated": 1796133594
+          "updated": 1797780749
         }
       },
       "versions": [
         {
-          "version": "0.4.6",
-          "publishTimestamp": 1796133594,
+          "version": "0.4.7",
+          "publishTimestamp": 1797780749,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-drawio",
-            "commit": "2fc6ed37a74ee9970e1c5f1d9e3ecfebc287796b"
+            "commit": "1ae832bbde83687c9f4e7abb1c59b3d9d57c7fa0"
           },
           "engines": {
-            "dsh": ">=0.2.0 <0.3.0"
+            "dsh": ">=0.3.0-0 <0.4.0"
           }
         }
       ]
@@ -558,69 +510,20 @@
         ],
         "sortKeys": {
           "featured": 70,
-          "updated": 1796134106
+          "updated": 1797780763
         }
       },
       "versions": [
         {
-          "version": "0.1.6",
-          "publishTimestamp": 1796134106,
+          "version": "0.1.7",
+          "publishTimestamp": 1797780763,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-obsidian",
-            "commit": "d2e2f150153548757ea649c39ad394c7025bf287"
+            "commit": "6b3887fd4d87bce1bb09516b8b61297e7ab4cac9"
           },
           "engines": {
-            "dsh": ">=0.2.0 <0.3.0"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@civilization/dsh-auth-login",
-      "title": {
-        "en": "Password Auth & Remote Access",
-        "zh": "密码登录与免 Token 访问"
-      },
-      "description": {
-        "en": "Replaces URL launch tokens with a mobile-friendly password login page, HMAC-SHA256 session cookies, brute-force protection, and LAN/proxy host compatibility.",
-        "zh": "以响应式密码登录页与 HMAC-SHA256 签名 Cookie 替代 URL 启动 Token，支持局域网/反代/移动端直接安全访问。"
-      },
-      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjgiIHkxPSI2IiB4Mj0iNTYiIHkyPSI1OCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiMwZWE1ZTkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxZDRlZDgiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iNTYiIGhlaWdodD0iNTYiIHJ4PSIxNCIgZmlsbD0idXJsKCNiZykiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNCAxNCkgc2NhbGUoMS41KSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSIxMSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjExIiByeD0iMiIvPjxwYXRoIGQ9Ik03IDExVjdhNSA1IDAgMCAxIDEwIDB2NCIvPjwvZz48L3N2Zz4=",
-      "author": "civilization-os",
-      "homepage": "https://github.com/civilization-os/dsh-auth-login#readme",
-      "repository": {
-        "url": "https://github.com/civilization-os/dsh-auth-login"
-      },
-      "metadata": {
-        "category": "security",
-        "keywords": [
-          "auth",
-          "login",
-          "password",
-          "remote-access",
-          "security",
-          "cookie"
-        ],
-        "labels": [
-          "guardrails"
-        ],
-        "sortKeys": {
-          "featured": 68,
-          "updated": 1796133578
-        }
-      },
-      "versions": [
-        {
-          "version": "0.1.0",
-          "publishTimestamp": 1796133578,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/civilization-os/dsh-auth-login",
-            "commit": "6e98f8a540f85a03c52c3d129462d5d7cff847de"
-          },
-          "engines": {
-            "dsh": ">=0.2.0 <0.3.0"
+            "dsh": ">=0.3.0-0 <0.4.0"
           }
         }
       ]

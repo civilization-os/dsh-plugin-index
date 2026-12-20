@@ -136,19 +136,6 @@ const CATALOG = [
     featured: 78,
   },
   {
-    dir: 'dsh-computer-operator',
-    repo: 'dsh-computer-operator',
-    title: { en: 'Windows Computer Operator', zh: '桌面操作助手' },
-    description: {
-      en: 'Windows native desktop automation plugin with multimodal visual grounding, mouse/keyboard control, window actions, and safety safeguards.',
-      zh: '基于 Windows 原生接口与多模态视觉定位的桌面自动化插件，支持鼠标键盘操作、窗口交互与安全护栏。',
-    },
-    category: 'automation',
-    labels: ['windows'],
-    keywords: ['computer-use', 'desktop', 'windows', 'gui', 'automation'],
-    featured: 75,
-  },
-  {
     dir: 'dsh-drawio',
     repo: 'dsh-drawio',
     title: { en: 'Draw.io Whiteboard', zh: 'Draw.io 架构白板' },
@@ -173,20 +160,6 @@ const CATALOG = [
     labels: ['sidebar-right'],
     keywords: ['obsidian', 'notes', 'vault', 'knowledge-graph', 'markdown'],
     featured: 70,
-  },
-  {
-    dir: 'dsh-auth-login',
-    repo: 'dsh-auth-login',
-    iconBg: ['#0ea5e9', '#1d4ed8'],
-    title: { en: 'Password Auth & Remote Access', zh: '密码登录与免 Token 访问' },
-    description: {
-      en: 'Replaces URL launch tokens with a mobile-friendly password login page, HMAC-SHA256 session cookies, brute-force protection, and LAN/proxy host compatibility.',
-      zh: '以响应式密码登录页与 HMAC-SHA256 签名 Cookie 替代 URL 启动 Token，支持局域网/反代/移动端直接安全访问。',
-    },
-    category: 'security',
-    labels: ['guardrails'],
-    keywords: ['auth', 'login', 'password', 'remote-access', 'security', 'cookie'],
-    featured: 68,
   },
 ]
 
@@ -271,7 +244,7 @@ const plugins = CATALOG.map((item) => {
           commit,
         },
         engines: {
-          ...(pkg.engines?.dsh ? { dsh: pkg.engines.dsh } : { dsh: '>=0.2.0 <0.3.0' }),
+          ...(pkg.engines?.dsh ? { dsh: pkg.engines.dsh } : { dsh: '>=0.3.0-0 <0.4.0' }),
         },
       },
     ],
@@ -286,7 +259,7 @@ const indexDoc = {
   },
   description: {
     en: 'Curated DeepSeek Harness (DSH) ecosystem plugins by civilization-os: multi-agent collaboration, intent verification, Git DAG workbench, GenUI, Playwright, Skill/MCP, and Obsidian.',
-    zh: 'Civilization OS 维护的 DeepSeek Harness (DSH) 扩展生态索引：收录多 Agent 协作指挥台、意图一致性守卫、Git 工作台、GenUI、Obsidian、Playwright、Skill/MCP 等 11 款插件。',
+    zh: 'Civilization OS 维护的 DeepSeek Harness (DSH) 扩展生态索引：收录多 Agent 协作指挥台、意图一致性守卫、Git 工作台、GenUI、Obsidian、Playwright、Skill/MCP 等 9 款插件。',
   },
   metadata: {
     categories: {
