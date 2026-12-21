@@ -32,7 +32,7 @@ DeepSeek Harness (DSH) **第三方插件市场索引仓库**（遵循 DSH Format
 
 | 分类 | 包名 | 插件名称 | 当前版本 | 核心能力 | 源码仓库 |
 | :--- | :--- | :--- | :---: | :--- | :--- |
-| 可视化与知识库 | `@civilization/deepseek-genui` | **GenUI 交互组件工坊** | `1.1.0` | 7 维富媒体生成式 UI 工作台，内置离线 Mermaid、ReactFlow、交互图表与右侧实时面板 | [deepseek-harness-genui](https://github.com/civilization-os/deepseek-harness-genui) |
+| 可视化与知识库 | `@civilization/deepseek-genui` | **GenUI 实时可视化** | `1.1.1` | 对话内嵌与右侧实时面板生成式 UI：自适应图表、分层拓扑图、多轮看板与 `genui-html` 沙箱画布 | [deepseek-harness-genui](https://github.com/civilization-os/deepseek-harness-genui) |
 | 工作区与开发工具 | `@civilization/dsh-git-workbench` | **Git 版本控制工作台** | `0.4.11` | 多泳道 DAG 提交图谱、工作区 Diff 比对、标签管理与分支切换胶囊 | [dsh-git-workbench](https://github.com/civilization-os/dsh-git-workbench) |
 | 工作区与开发工具 | `@civilization/dsh-workspace-files` | **工作区文件增强** | `0.4.1` | 增强工作区文件树浏览、即时模糊检索与一键 `@-mention` 引用 | [dsh-workspace-files](https://github.com/civilization-os/dsh-workspace-files) |
 | 工作区与开发工具 | `@civilization/deepseek-harness-skill-mcp` | **技能与 MCP 中心** | `0.3.7` | 左侧栏统一管理自定义 Skill 目录、热插拔 Stdio/HTTP/SSE MCP 与工具白名单 | [dsh-skill-mcp](https://github.com/civilization-os/dsh-skill-mcp) |

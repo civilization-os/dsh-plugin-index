@@ -45,13 +45,13 @@ const CATALOG = [
   {
     dir: 'deepseek-genui',
     repo: 'deepseek-harness-genui',
-    title: { en: 'GenUI Interactive Studio', zh: 'GenUI 交互组件工坊' },
+    title: { en: 'GenUI Interactive UI', zh: 'GenUI 实时可视化' },
     description: {
-      en: '7-dimensional rich generative UI workbench for DSH featuring offline Mermaid diagrams, ReactFlow graphs, interactive charts, and host-isolated rendering.',
-      zh: 'DSH 富媒体交互组件工作台：支持离线 Mermaid、ReactFlow 拓扑图、交互式数据可视化图表及宿主隔离渲染。',
+      en: 'Inline chat generative UI & right-pane Live Board featuring responsive charts, adaptive topology diagrams, interactive cards, and isolated genui-html sandbox widgets.',
+      zh: '对话内嵌与右侧实时面板生成式 UI 运行时：支持自适应高精度图表、分层拓扑图、多轮交互卡片及隔离 genui-html 沙箱画布。',
     },
     category: 'knowledge-ui',
-    labels: ['recommended', 'sidebar-left'],
+    labels: ['recommended', 'sidebar-right'],
     keywords: ['genui', 'generative-ui', 'mermaid', 'reactflow', 'visualization'],
     featured: 90,
   },

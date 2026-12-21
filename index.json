@@ -94,12 +94,12 @@
     {
       "name": "@civilization/deepseek-genui",
       "title": {
-        "en": "GenUI Interactive Studio",
-        "zh": "GenUI 交互组件工坊"
+        "en": "GenUI Interactive UI",
+        "zh": "GenUI 实时可视化"
       },
       "description": {
-        "en": "7-dimensional rich generative UI workbench for DSH featuring offline Mermaid diagrams, ReactFlow graphs, interactive charts, and host-isolated rendering.",
-        "zh": "DSH 富媒体交互组件工作台：支持离线 Mermaid、ReactFlow 拓扑图、交互式数据可视化图表及宿主隔离渲染。"
+        "en": "Inline chat generative UI & right-pane Live Board featuring responsive charts, adaptive topology diagrams, interactive cards, and isolated genui-html sandbox widgets.",
+        "zh": "对话内嵌与右侧实时面板生成式 UI 运行时：支持自适应高精度图表、分层拓扑图、多轮交互卡片及隔离 genui-html 沙箱画布。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjMkY2RkVEIi8+CiAgPHBhdGggZD0iTTkgMTFoMTRNOSAxNmg5TTkgMjFoNSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTIyLjQgMTYuOGwxLjMgMy4zIDMuMyAxLjMtMy4zIDEuMy0xLjMgMy4zLTEuMy0zLjMtMy4zLTEuMyAzLjMtMS4zeiIgZmlsbD0iI0ZGRkZGRiIvPgo8L3N2Zz4K",
       "author": "civilization-os",
@@ -118,21 +118,21 @@
         ],
         "labels": [
           "recommended",
-          "sidebar-left"
+          "sidebar-right"
         ],
         "sortKeys": {
           "featured": 90,
-          "updated": 1797786046
+          "updated": 1797874328
         }
       },
       "versions": [
         {
-          "version": "1.1.0",
-          "publishTimestamp": 1797786046,
+          "version": "1.1.1",
+          "publishTimestamp": 1797874328,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/deepseek-harness-genui",
-            "commit": "dacc96a8bfa45c0746ed2ffc3620ab235fb87d11"
+            "commit": "20357dfda795070cbd6d2e8612d0f4a0d4ea3f0c"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.4.0"
