@@ -5,8 +5,8 @@
     "zh": "Civilization OS 插件市场索引"
   },
   "description": {
-    "en": "Curated DeepSeek Harness (DSH) ecosystem plugins by civilization-os: multi-agent collaboration, intent verification, Git DAG workbench, GenUI, Playwright, Skill/MCP, and Obsidian.",
-    "zh": "Civilization OS 维护的 DeepSeek Harness (DSH) 扩展生态索引：收录多 Agent 协作指挥台、意图一致性守卫、Git 工作台、GenUI、Obsidian、Playwright、Skill/MCP 等 9 款插件。"
+    "en": "Curated DeepSeek Harness (DSH) ecosystem plugins by civilization-os: GenUI, Git DAG workbench, Workspace Files, Skill/MCP, Playwright, Draw.io, and Obsidian.",
+    "zh": "Civilization OS 维护的 DeepSeek Harness (DSH) 扩展生态索引：收录 Git 工作台、GenUI、Obsidian、Playwright、Skill/MCP 等 7 款插件。"
   },
   "metadata": {
     "categories": {
@@ -91,106 +91,6 @@
     }
   },
   "plugins": [
-    {
-      "name": "@civilization/dsh-team-studio",
-      "title": {
-        "en": "Team Studio",
-        "zh": "Team 协作指挥台"
-      },
-      "description": {
-        "en": "Multi-Agent collaboration studio sidebar with role presets, read-only & write-scope guardrails, drill-down deliverables, task board, and Intent Guard integration.",
-        "zh": "Multi-Agent 协作指挥台：内置专家角色模板、只读与 write_scopes 写范围守卫、二级汇报钻取、任务与产物看板，并联动 Intent Guard 实现总意图对齐。"
-      },
-      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjgiIHkxPSI2IiB4Mj0iNTYiIHkyPSI1OCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiM2MzY2ZjEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MzM4Y2EiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iNTYiIGhlaWdodD0iNTYiIHJ4PSIxNCIgZmlsbD0idXJsKCNiZykiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNCAxNCkgc2NhbGUoMS41KSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTYgMjF2LTJhNCA0IDAgMCAwLTQtNEg2YTQgNCAwIDAgMC00IDR2MiIvPgogIDxjaXJjbGUgY3g9IjkiIGN5PSI3IiByPSI0Ii8+CiAgPHBhdGggZD0iTTIyIDIxdi0yYTQgNCAwIDAgMC0zLTMuODciLz4KICA8cGF0aCBkPSJNMTYgMy4xM2E0IDQgMCAwIDEgMCA3Ljc1Ii8+PC9nPjwvc3ZnPg==",
-      "author": "civilization-os",
-      "homepage": "https://github.com/civilization-os/dsh-team-studio#readme",
-      "repository": {
-        "url": "https://github.com/civilization-os/dsh-team-studio"
-      },
-      "metadata": {
-        "category": "agent-collaboration",
-        "keywords": [
-          "multi-agent",
-          "team",
-          "orchestration",
-          "subagent",
-          "write-guard",
-          "sidebar"
-        ],
-        "labels": [
-          "recommended",
-          "sidebar-right",
-          "guardrails"
-        ],
-        "sortKeys": {
-          "featured": 100,
-          "updated": 1797780781
-        }
-      },
-      "versions": [
-        {
-          "version": "0.1.2",
-          "publishTimestamp": 1797780781,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/civilization-os/dsh-team-studio",
-            "commit": "0c912d3edc01f223174aa16c99ebfd5019b322ea"
-          },
-          "engines": {
-            "dsh": ">=0.3.0-0 <0.4.0"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@civilization/dsh-intent-guard",
-      "title": {
-        "en": "Intent Guard",
-        "zh": "意图对齐守卫"
-      },
-      "description": {
-        "en": "Lightweight sidecar intent parser and turn-end alignment verifier using low-reasoning checks to prevent goal drift and trigger automatic steering.",
-        "zh": "轻量旁路意图解析与目标一致性校验守卫：低推理旁路提炼目标清单，结束前核验执行结果并自动触发偏差纠偏。"
-      },
-      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjgiIHkxPSI2IiB4Mj0iNTYiIHkyPSI1OCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiMxMGI5ODEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwNDc4NTciLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iNTYiIGhlaWdodD0iNTYiIHJ4PSIxNCIgZmlsbD0idXJsKCNiZykiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNCAxNCkgc2NhbGUoMS41KSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMjJzOC00IDgtMTBWNWwtOC0zLTggM3Y3YzAgNiA4IDEwIDggMTB6Ii8+CiAgPHBhdGggZD0ibTkgMTIgMiAyIDQtNCIvPjwvZz48L3N2Zz4=",
-      "author": "civilization-os",
-      "homepage": "https://github.com/civilization-os/dsh-intent-guard#readme",
-      "repository": {
-        "url": "https://github.com/civilization-os/dsh-intent-guard"
-      },
-      "metadata": {
-        "category": "agent-collaboration",
-        "keywords": [
-          "intent",
-          "guardrails",
-          "verification",
-          "alignment",
-          "steering"
-        ],
-        "labels": [
-          "recommended",
-          "guardrails"
-        ],
-        "sortKeys": {
-          "featured": 95,
-          "updated": 1797780758
-        }
-      },
-      "versions": [
-        {
-          "version": "0.2.2",
-          "publishTimestamp": 1797780758,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/civilization-os/dsh-intent-guard",
-            "commit": "f4c86faabda00e97f6ba3fb3c538e5b32043de0b"
-          },
-          "engines": {
-            "dsh": ">=0.3.0-0 <0.4.0"
-          }
-        }
-      ]
-    },
     {
       "name": "@civilization/deepseek-genui",
       "title": {

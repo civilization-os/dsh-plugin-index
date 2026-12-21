@@ -43,34 +43,6 @@ function toSvgDataUri(svgRaw) {
 
 const CATALOG = [
   {
-    dir: 'dsh-team-studio',
-    repo: 'dsh-team-studio',
-    iconBg: ['#6366f1', '#4338ca'],
-    title: { en: 'Team Studio', zh: 'Team 协作指挥台' },
-    description: {
-      en: 'Multi-Agent collaboration studio sidebar with role presets, read-only & write-scope guardrails, drill-down deliverables, task board, and Intent Guard integration.',
-      zh: 'Multi-Agent 协作指挥台：内置专家角色模板、只读与 write_scopes 写范围守卫、二级汇报钻取、任务与产物看板，并联动 Intent Guard 实现总意图对齐。',
-    },
-    category: 'agent-collaboration',
-    labels: ['recommended', 'sidebar-right', 'guardrails'],
-    keywords: ['multi-agent', 'team', 'orchestration', 'subagent', 'write-guard', 'sidebar'],
-    featured: 100,
-  },
-  {
-    dir: 'dsh-intent-guard',
-    repo: 'dsh-intent-guard',
-    iconBg: ['#10b981', '#047857'],
-    title: { en: 'Intent Guard', zh: '意图对齐守卫' },
-    description: {
-      en: 'Lightweight sidecar intent parser and turn-end alignment verifier using low-reasoning checks to prevent goal drift and trigger automatic steering.',
-      zh: '轻量旁路意图解析与目标一致性校验守卫：低推理旁路提炼目标清单，结束前核验执行结果并自动触发偏差纠偏。',
-    },
-    category: 'agent-collaboration',
-    labels: ['recommended', 'guardrails'],
-    keywords: ['intent', 'guardrails', 'verification', 'alignment', 'steering'],
-    featured: 95,
-  },
-  {
     dir: 'deepseek-genui',
     repo: 'deepseek-harness-genui',
     title: { en: 'GenUI Interactive Studio', zh: 'GenUI 交互组件工坊' },
@@ -258,8 +230,8 @@ const indexDoc = {
     zh: 'Civilization OS 插件市场索引',
   },
   description: {
-    en: 'Curated DeepSeek Harness (DSH) ecosystem plugins by civilization-os: multi-agent collaboration, intent verification, Git DAG workbench, GenUI, Playwright, Skill/MCP, and Obsidian.',
-    zh: 'Civilization OS 维护的 DeepSeek Harness (DSH) 扩展生态索引：收录多 Agent 协作指挥台、意图一致性守卫、Git 工作台、GenUI、Obsidian、Playwright、Skill/MCP 等 9 款插件。',
+    en: 'Curated DeepSeek Harness (DSH) ecosystem plugins by civilization-os: GenUI, Git DAG workbench, Workspace Files, Skill/MCP, Playwright, Draw.io, and Obsidian.',
+    zh: 'Civilization OS 维护的 DeepSeek Harness (DSH) 扩展生态索引：收录 Git 工作台、GenUI、Obsidian、Playwright、Skill/MCP 等 7 款插件。',
   },
   metadata: {
     categories: {
