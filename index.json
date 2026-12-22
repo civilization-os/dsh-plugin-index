@@ -122,17 +122,17 @@
         ],
         "sortKeys": {
           "featured": 90,
-          "updated": 1797874328
+          "updated": 1797958874
         }
       },
       "versions": [
         {
-          "version": "1.1.1",
-          "publishTimestamp": 1797874328,
+          "version": "1.2.0",
+          "publishTimestamp": 1797958874,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/deepseek-harness-genui",
-            "commit": "20357dfda795070cbd6d2e8612d0f4a0d4ea3f0c"
+            "commit": "f21d26e3308f33173b7f51f093fc79bd3222d16b"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.4.0"
