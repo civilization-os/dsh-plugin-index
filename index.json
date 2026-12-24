@@ -122,20 +122,20 @@
         ],
         "sortKeys": {
           "featured": 90,
-          "updated": 1797959353
+          "updated": 1798129234
         }
       },
       "versions": [
         {
-          "version": "1.3.0",
-          "publishTimestamp": 1797959353,
+          "version": "1.3.1",
+          "publishTimestamp": 1798129234,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/deepseek-harness-genui",
-            "commit": "c67e2aa84ef2fb139e797f00edf23e4dc5f1428c"
+            "commit": "1d33a0d62bd5d9ae4ef8e01c810de266bb516e2a"
           },
           "engines": {
-            "dsh": ">=0.3.0-0 <0.4.0"
+            "dsh": ">=0.3.0-0 <0.5.0-0"
           }
         }
       ]
@@ -172,20 +172,20 @@
         ],
         "sortKeys": {
           "featured": 88,
-          "updated": 1797780754
+          "updated": 1798129246
         }
       },
       "versions": [
         {
-          "version": "0.4.11",
-          "publishTimestamp": 1797780754,
+          "version": "0.4.12",
+          "publishTimestamp": 1798129246,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-git-workbench",
-            "commit": "121630035d9b14f8e814416db30ec062ef2e2019"
+            "commit": "fba2469ff0e057f68933fd80eac6e96b15ee903b"
           },
           "engines": {
-            "dsh": ">=0.3.0-0 <0.4.0"
+            "dsh": ">=0.3.0-0 <0.5.0-0"
           }
         }
       ]
@@ -220,20 +220,20 @@
         ],
         "sortKeys": {
           "featured": 82,
-          "updated": 1797780785
+          "updated": 1798129255
         }
       },
       "versions": [
         {
-          "version": "0.4.1",
-          "publishTimestamp": 1797780785,
+          "version": "0.4.2",
+          "publishTimestamp": 1798129255,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-workspace-files",
-            "commit": "7ad402331da3680eb57b1ac1656d69b31d033a8e"
+            "commit": "3407ae29417d4f57c90e04e6cb6db5403658b590"
           },
           "engines": {
-            "dsh": ">=0.3.0-0 <0.4.0"
+            "dsh": ">=0.3.0-0 <0.5.0-0"
           }
         }
       ]
@@ -245,8 +245,8 @@
         "zh": "技能与 MCP 中心"
       },
       "description": {
-        "en": "Unified left-sidebar hub for scanning custom external Skills, hot-plugging Stdio/HTTP/SSE MCP servers, and managing global tool allowlists.",
-        "zh": "左侧栏一级技能与 MCP 服务中枢：支持扫描自定义 Skill 目录、热插拔 Stdio/HTTP/SSE MCP 服务以及工具权限白名单管理。"
+        "en": "Unified left-sidebar hub for managing local Skill libraries and hot-plugging Stdio/HTTP/SSE MCP servers.",
+        "zh": "左侧栏一级技能与 MCP 中心：极简管理本地 Skill 技能库与 Stdio/HTTP/SSE MCP 工具服务。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjN0MzQUVEIi8+CiAgPHBhdGggZD0iTTExIDZ2NU0yMSA2djVNOCAxMWgxNnY2YTggOCAwIDAgMS04IDhoMGE4IDggMCAwIDEtOC04di02eiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTE2IDI1djMiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K",
       "author": "civilization-os",
@@ -268,20 +268,20 @@
         ],
         "sortKeys": {
           "featured": 80,
-          "updated": 1797780776
+          "updated": 1798129040
         }
       },
       "versions": [
         {
-          "version": "0.3.7",
-          "publishTimestamp": 1797780776,
+          "version": "0.4.0",
+          "publishTimestamp": 1798129040,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-skill-mcp",
-            "commit": "76c753029824b52afe08ebe6fdeaa059b69880c4"
+            "commit": "eb948f795a10353c626b341af1b1bf14132d8753"
           },
           "engines": {
-            "dsh": ">=0.3.0-0 <0.4.0"
+            "dsh": ">=0.3.0-0 <0.5.0-0"
           }
         }
       ]
@@ -293,8 +293,8 @@
         "zh": "Playwright 浏览器驱动"
       },
       "description": {
-        "en": "Native Chrome/Edge browser automation driver with DOM extraction, trusted origin policies, sensitive header control, and reusable Runbook debugging.",
-        "zh": "本机 Chrome/Edge 浏览器自动化驱动：支持网页交互、DOM 树提取、安全信任域管控与 Runbook 录制回放调试工作台。"
+        "en": "Chrome/Edge browser automation driver with native AI aria snapshots, CDP attach, batch actions, console capture, and reusable manuals.",
+        "zh": "Chrome/Edge 浏览器驱动：支持原生 AI aria 快照、增量 delta、CDP 附着与一键启动、批量操作、控制台日志及操作手册。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjMkVBRDMzIi8+CiAgPHJlY3QgeD0iNiIgeT0iNyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE3IiByeD0iMy41IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwYXRoIGQ9Ik02IDEyaDIwIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxjaXJjbGUgY3g9IjEwIiBjeT0iOS41IiByPSIxLjIiIGZpbGw9IiNGRkZGRkYiLz4KICA8Y2lyY2xlIGN4PSIxMy41IiBjeT0iOS41IiByPSIxLjIiIGZpbGw9IiNGRkZGRkYiLz4KICA8cGF0aCBkPSJNMTIgMTcuNWwyLjUgMi41IDUtNSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K",
       "author": "civilization-os",
@@ -316,20 +316,20 @@
         ],
         "sortKeys": {
           "featured": 78,
-          "updated": 1797780772
+          "updated": 1798129047
         }
       },
       "versions": [
         {
-          "version": "0.9.6",
-          "publishTimestamp": 1797780772,
+          "version": "0.10.0",
+          "publishTimestamp": 1798129047,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-playwright",
-            "commit": "7a629f9bd30d1c278638d9a4c935512ef74f6f5f"
+            "commit": "60a1b8dac27af2742f8d57747d2cbc40449990a4"
           },
           "engines": {
-            "dsh": ">=0.3.0-0 <0.4.0"
+            "dsh": ">=0.3.0-0 <0.5.0-0"
           }
         }
       ]
@@ -362,20 +362,20 @@
         "labels": [],
         "sortKeys": {
           "featured": 72,
-          "updated": 1797780749
+          "updated": 1798129239
         }
       },
       "versions": [
         {
-          "version": "0.4.7",
-          "publishTimestamp": 1797780749,
+          "version": "0.4.8",
+          "publishTimestamp": 1798129239,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-drawio",
-            "commit": "1ae832bbde83687c9f4e7abb1c59b3d9d57c7fa0"
+            "commit": "2d35560165d9928637e129b399458098532634bc"
           },
           "engines": {
-            "dsh": ">=0.3.0-0 <0.4.0"
+            "dsh": ">=0.3.0-0 <0.5.0-0"
           }
         }
       ]
@@ -410,20 +410,20 @@
         ],
         "sortKeys": {
           "featured": 70,
-          "updated": 1797780763
+          "updated": 1798129250
         }
       },
       "versions": [
         {
-          "version": "0.1.7",
-          "publishTimestamp": 1797780763,
+          "version": "0.1.8",
+          "publishTimestamp": 1798129250,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-obsidian",
-            "commit": "6b3887fd4d87bce1bb09516b8b61297e7ab4cac9"
+            "commit": "8e9a15187520eb92ac43704be518a77a2cb85e63"
           },
           "engines": {
-            "dsh": ">=0.3.0-0 <0.4.0"
+            "dsh": ">=0.3.0-0 <0.5.0-0"
           }
         }
       ]
