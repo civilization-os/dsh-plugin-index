@@ -172,17 +172,17 @@
         ],
         "sortKeys": {
           "featured": 88,
-          "updated": 1798129246
+          "updated": 1798130291
         }
       },
       "versions": [
         {
           "version": "0.4.12",
-          "publishTimestamp": 1798129246,
+          "publishTimestamp": 1798130291,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-git-workbench",
-            "commit": "fba2469ff0e057f68933fd80eac6e96b15ee903b"
+            "commit": "dc2971a863bd0d56925cfa18378bb0a1879e8daa"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
@@ -268,17 +268,17 @@
         ],
         "sortKeys": {
           "featured": 80,
-          "updated": 1798129040
+          "updated": 1798130275
         }
       },
       "versions": [
         {
           "version": "0.4.0",
-          "publishTimestamp": 1798129040,
+          "publishTimestamp": 1798130275,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-skill-mcp",
-            "commit": "eb948f795a10353c626b341af1b1bf14132d8753"
+            "commit": "65b02f0da606a985e0b06e3e17e1b80d0cab720d"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
@@ -362,17 +362,17 @@
         "labels": [],
         "sortKeys": {
           "featured": 72,
-          "updated": 1798129239
+          "updated": 1798130285
         }
       },
       "versions": [
         {
           "version": "0.4.8",
-          "publishTimestamp": 1798129239,
+          "publishTimestamp": 1798130285,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-drawio",
-            "commit": "2d35560165d9928637e129b399458098532634bc"
+            "commit": "a55a7685a919f46a4869ff851066f5df37ce6490"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
