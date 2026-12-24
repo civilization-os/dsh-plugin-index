@@ -5,8 +5,8 @@
     "zh": "Civilization OS 插件市场索引"
   },
   "description": {
-    "en": "Curated DeepSeek Harness (DSH) ecosystem plugins by civilization-os: GenUI, Git DAG workbench, Workspace Files, Skill/MCP, Playwright, Draw.io, and Obsidian.",
-    "zh": "Civilization OS 维护的 DeepSeek Harness (DSH) 扩展生态索引：收录 Git 工作台、GenUI、Obsidian、Playwright、Skill/MCP 等 7 款插件。"
+    "en": "Curated DeepSeek Harness (DSH) ecosystem plugins by civilization-os: GenUI, Git DAG workbench, Workspace Files, Skill/MCP, Playwright, and Draw.io.",
+    "zh": "Civilization OS 维护的 DeepSeek Harness (DSH) 扩展生态索引：收录 Git 工作台、GenUI、Playwright、Skill/MCP、工作区文件与 Draw.io 等 6 款插件。"
   },
   "metadata": {
     "categories": {
@@ -172,17 +172,17 @@
         ],
         "sortKeys": {
           "featured": 88,
-          "updated": 1798130291
+          "updated": 1798134625
         }
       },
       "versions": [
         {
-          "version": "0.4.12",
-          "publishTimestamp": 1798130291,
+          "version": "0.4.13",
+          "publishTimestamp": 1798134625,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-git-workbench",
-            "commit": "dc2971a863bd0d56925cfa18378bb0a1879e8daa"
+            "commit": "383ec7673eba22398922db3336be7f75784f23c6"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
@@ -220,17 +220,17 @@
         ],
         "sortKeys": {
           "featured": 82,
-          "updated": 1798129255
+          "updated": 1798134613
         }
       },
       "versions": [
         {
-          "version": "0.4.2",
-          "publishTimestamp": 1798129255,
+          "version": "0.4.3",
+          "publishTimestamp": 1798134613,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-workspace-files",
-            "commit": "3407ae29417d4f57c90e04e6cb6db5403658b590"
+            "commit": "5d34d08a43bdbcfd969b4f32025f5b625348dd2f"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
@@ -362,65 +362,17 @@
         "labels": [],
         "sortKeys": {
           "featured": 72,
-          "updated": 1798130285
+          "updated": 1798134619
         }
       },
       "versions": [
         {
-          "version": "0.4.8",
-          "publishTimestamp": 1798130285,
+          "version": "0.4.9",
+          "publishTimestamp": 1798134619,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-drawio",
-            "commit": "a55a7685a919f46a4869ff851066f5df37ce6490"
-          },
-          "engines": {
-            "dsh": ">=0.3.0-0 <0.5.0-0"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@civilization/dsh-obsidian",
-      "title": {
-        "en": "Obsidian Knowledge Bridge",
-        "zh": "Obsidian 知识库联动"
-      },
-      "description": {
-        "en": "Right-sidebar integration for local Obsidian vaults featuring active note awareness, backlink graph navigation, and agent note tools.",
-        "zh": "原生联动本地 Obsidian 知识库：自动嗅探活动 Vault、活跃笔记感知、双链拓扑图谱及一键唤起客户端。"
-      },
-      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjNkI0NkMxIi8+CiAgPHBhdGggZD0iTTEyIDdsLTQgOCA4IDEwIDgtMTAtNC04aC04eiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik04IDE1aDE2TTE2IDd2MTgiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo=",
-      "author": "civilization-os",
-      "homepage": "https://github.com/civilization-os/dsh-obsidian#readme",
-      "repository": {
-        "url": "https://github.com/civilization-os/dsh-obsidian"
-      },
-      "metadata": {
-        "category": "knowledge-ui",
-        "keywords": [
-          "obsidian",
-          "notes",
-          "vault",
-          "knowledge-graph",
-          "markdown"
-        ],
-        "labels": [
-          "sidebar-right"
-        ],
-        "sortKeys": {
-          "featured": 70,
-          "updated": 1798129250
-        }
-      },
-      "versions": [
-        {
-          "version": "0.1.8",
-          "publishTimestamp": 1798129250,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/civilization-os/dsh-obsidian",
-            "commit": "8e9a15187520eb92ac43704be518a77a2cb85e63"
+            "commit": "2e40ddef52f62a1ec8fe18d28708fc02044b6241"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
