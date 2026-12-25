@@ -122,17 +122,17 @@
         ],
         "sortKeys": {
           "featured": 90,
-          "updated": 1798129234
+          "updated": 1798223934
         }
       },
       "versions": [
         {
           "version": "1.3.1",
-          "publishTimestamp": 1798129234,
+          "publishTimestamp": 1798223934,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/deepseek-harness-genui",
-            "commit": "1d33a0d62bd5d9ae4ef8e01c810de266bb516e2a"
+            "commit": "25f73d98e61ef9eb326b455f15452f7441aa9db0"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
@@ -172,17 +172,17 @@
         ],
         "sortKeys": {
           "featured": 88,
-          "updated": 1798134625
+          "updated": 1798223923
         }
       },
       "versions": [
         {
-          "version": "0.4.13",
-          "publishTimestamp": 1798134625,
+          "version": "1.0.0",
+          "publishTimestamp": 1798223923,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-git-workbench",
-            "commit": "383ec7673eba22398922db3336be7f75784f23c6"
+            "commit": "43b5eaaf3ab4ebfb4a686607525476a1dfb0ca40"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
@@ -220,17 +220,17 @@
         ],
         "sortKeys": {
           "featured": 82,
-          "updated": 1798134613
+          "updated": 1798223912
         }
       },
       "versions": [
         {
-          "version": "0.4.3",
-          "publishTimestamp": 1798134613,
+          "version": "1.0.0",
+          "publishTimestamp": 1798223912,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-workspace-files",
-            "commit": "5d34d08a43bdbcfd969b4f32025f5b625348dd2f"
+            "commit": "5507a52f9bead547c96b443b35f49d3afc57cb76"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
@@ -268,17 +268,17 @@
         ],
         "sortKeys": {
           "featured": 80,
-          "updated": 1798130275
+          "updated": 1798223928
         }
       },
       "versions": [
         {
-          "version": "0.4.0",
-          "publishTimestamp": 1798130275,
+          "version": "1.0.0",
+          "publishTimestamp": 1798223928,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-skill-mcp",
-            "commit": "65b02f0da606a985e0b06e3e17e1b80d0cab720d"
+            "commit": "8ab123202c26cb58eaa0535fa2eda1b82bc27ee0"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
@@ -316,17 +316,17 @@
         ],
         "sortKeys": {
           "featured": 78,
-          "updated": 1798222255
+          "updated": 1798223907
         }
       },
       "versions": [
         {
-          "version": "0.10.1",
-          "publishTimestamp": 1798222255,
+          "version": "1.0.0",
+          "publishTimestamp": 1798223907,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-playwright",
-            "commit": "86635071efcfae5f7cb01c3ef8de1c64312a2949"
+            "commit": "8bf8ce6ed498e2e84d1ecf8eeec09b024c8909ae"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
@@ -362,17 +362,17 @@
         "labels": [],
         "sortKeys": {
           "featured": 72,
-          "updated": 1798134619
+          "updated": 1798223917
         }
       },
       "versions": [
         {
-          "version": "0.4.9",
-          "publishTimestamp": 1798134619,
+          "version": "1.0.0",
+          "publishTimestamp": 1798223917,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-drawio",
-            "commit": "2e40ddef52f62a1ec8fe18d28708fc02044b6241"
+            "commit": "ebce3250568cd721836e3654443bcfc7a9179c09"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
