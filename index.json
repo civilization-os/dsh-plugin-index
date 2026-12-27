@@ -293,8 +293,8 @@
         "zh": "Playwright 浏览器驱动"
       },
       "description": {
-        "en": "Chrome/Edge browser automation driver with native AI aria snapshots, CDP attach, batch actions, console capture, and reusable manuals.",
-        "zh": "Chrome/Edge 浏览器驱动：支持原生 AI aria 快照、增量 delta、CDP 附着与一键启动、批量操作、控制台日志及操作手册。"
+        "en": "Chrome/Edge browser automation driver with side-by-side live CDP screencast takeover, default AI aria snapshots, action highlights, download persistence, and reusable manuals.",
+        "zh": "Chrome/Edge 浏览器驱动：支持对话右侧栏实时画面与人工接管、默认 AI aria 快照、全动作高亮、下载落盘、CDP 附着与操作手册。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjMkVBRDMzIi8+CiAgPHJlY3QgeD0iNiIgeT0iNyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE3IiByeD0iMy41IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwYXRoIGQ9Ik02IDEyaDIwIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxjaXJjbGUgY3g9IjEwIiBjeT0iOS41IiByPSIxLjIiIGZpbGw9IiNGRkZGRkYiLz4KICA8Y2lyY2xlIGN4PSIxMy41IiBjeT0iOS41IiByPSIxLjIiIGZpbGw9IiNGRkZGRkYiLz4KICA8cGF0aCBkPSJNMTIgMTcuNWwyLjUgMi41IDUtNSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K",
       "author": "civilization-os",
@@ -308,25 +308,27 @@
           "playwright",
           "browser",
           "automation",
+          "live-view",
           "runbook",
           "e2e"
         ],
         "labels": [
-          "sidebar-left"
+          "sidebar-left",
+          "sidebar-right"
         ],
         "sortKeys": {
           "featured": 78,
-          "updated": 1798223907
+          "updated": 1798396405
         }
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1798223907,
+          "version": "1.1.0",
+          "publishTimestamp": 1798396405,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-playwright",
-            "commit": "8bf8ce6ed498e2e84d1ecf8eeec09b024c8909ae"
+            "commit": "6c2f979c9c07d4b04249393e9f73bd06f9e70a8e"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
