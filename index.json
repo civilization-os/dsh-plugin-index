@@ -220,17 +220,17 @@
         ],
         "sortKeys": {
           "featured": 82,
-          "updated": 1798223912
+          "updated": 1798440919
         }
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1798223912,
+          "version": "1.0.1",
+          "publishTimestamp": 1798440919,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-workspace-files",
-            "commit": "5507a52f9bead547c96b443b35f49d3afc57cb76"
+            "commit": "15a9041739202e1d2acd59bcb5101f6ea92e959f"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
