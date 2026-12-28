@@ -318,17 +318,17 @@
         ],
         "sortKeys": {
           "featured": 78,
-          "updated": 1798396405
+          "updated": 1798424540
         }
       },
       "versions": [
         {
-          "version": "1.1.0",
-          "publishTimestamp": 1798396405,
+          "version": "1.1.1",
+          "publishTimestamp": 1798424540,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-playwright",
-            "commit": "6c2f979c9c07d4b04249393e9f73bd06f9e70a8e"
+            "commit": "606cd0ddb9dcf354164a95a511e393d8fb04c6b1"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
