@@ -268,17 +268,17 @@
         ],
         "sortKeys": {
           "featured": 80,
-          "updated": 1798223928
+          "updated": 1798684260
         }
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1798223928,
+          "version": "1.0.1",
+          "publishTimestamp": 1798684260,
           "source": {
             "type": "git",
             "url": "https://github.com/civilization-os/dsh-skill-mcp",
-            "commit": "8ab123202c26cb58eaa0535fa2eda1b82bc27ee0"
+            "commit": "15610893ce35ca766e1809bce1f96dd868e4b18e"
           },
           "engines": {
             "dsh": ">=0.3.0-0 <0.5.0-0"
